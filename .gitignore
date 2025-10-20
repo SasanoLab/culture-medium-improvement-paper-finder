@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+**/__pycache__/**
+
+outputs/
+outputs_all/
+run_demo.sh
